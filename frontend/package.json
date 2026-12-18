@@ -10,8 +10,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "axios": "^1.22.0",
+    "bootstrap": "^5.3.9",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
     "@types/react": "^19.3.3",
